@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b2340"/><stop offset="1" stop-color="#23533f"/></linearGradient>
+    <linearGradient id="tree" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2e8b57"/><stop offset="1" stop-color="#0e3b26"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".85"><circle cx="100" cy="120" r="3"/><circle cx="240" cy="90" r="2"/><circle cx="400" cy="150" r="3"/><circle cx="560" cy="100" r="2"/><circle cx="700" cy="170" r="3"/></g>
+  <path d="M400 130 l14 30 32 4 -23 22 6 32 -29-15 -29 15 6-32 -23-22 32-4z" fill="#f5c451"/>
+  <g fill="url(#tree)">
+    <polygon points="400,190 300,380 500,380"/>
+    <polygon points="400,300 260,520 540,520"/>
+    <polygon points="400,420 210,690 590,690"/>
+  </g>
+  <rect x="380" y="680" width="40" height="80" fill="#5b3a21"/>
+  <g stroke="#f5c451" stroke-width="2" fill="none" opacity=".8"><path d="M280 380 q120 50 240 0"/><path d="M240 520 q160 60 320 0"/><path d="M200 690 q200 70 400 0"/></g>
+  <g fill="#ffe9a3"><circle cx="340" cy="300" r="7"/><circle cx="460" cy="320" r="7"/><circle cx="300" cy="460" r="7"/><circle cx="400" cy="480" r="7"/><circle cx="500" cy="470" r="7"/><circle cx="260" cy="620" r="7"/><circle cx="360" cy="640" r="7"/><circle cx="460" cy="630" r="7"/><circle cx="550" cy="650" r="7"/></g>
+  <g fill="#0b1a32"><circle cx="200" cy="740" r="26"/><path d="M170 800 q30 -56 60 0z"/><circle cx="600" cy="744" r="25"/><path d="M572 804 q28 -56 56 0z"/></g>
+  <path d="M0 800 Q400 740 800 800 L800 1000 L0 1000Z" fill="#eaf3ff" opacity=".92"/>
+  <text x="400" y="920" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#123252" letter-spacing="6">我们的圣诞树</text>
+  <text x="400" y="962" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1b5e3c" letter-spacing="4">12 · 25</text>
+</svg>

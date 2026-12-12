@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b1a12"/><stop offset="1" stop-color="#5c3318"/></linearGradient>
+    <radialGradient id="fire"><stop stop-color="#ffe9a3"/><stop offset=".5" stop-color="#ef6c00" stop-opacity=".8"/><stop offset="1" stop-color="#ef6c00" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="180" y="380" width="440" height="420" rx="12" fill="#3e2417"/>
+  <rect x="220" y="430" width="360" height="330" rx="8" fill="#120d09"/>
+  <circle cx="400" cy="620" r="190" fill="url(#fire)"/>
+  <path d="M400 720 q-70 -60 -40 -140 q10 50 50 60 q-10 -80 40 -130 q10 80 50 110 q30 -10 30 -50 q40 80 -20 150z" fill="#ff8f00"/>
+  <path d="M400 720 q-40 -40 -20 -90 q10 40 40 50 q20 -40 30 -70 q20 50 20 110z" fill="#ffe082"/>
+  <rect x="180" y="780" width="440" height="40" rx="8" fill="#6d4326"/>
+  <g>
+    <path d="M270 430 h60 v120 q-30 24 -60 0z" fill="#c62828"/>
+    <path d="M470 430 h60 v120 q-30 24 -60 0z" fill="#1b5e3c"/>
+    <rect x="270" y="424" width="60" height="14" rx="6" fill="#f5c451"/>
+    <rect x="470" y="424" width="60" height="14" rx="6" fill="#f5c451"/>
+  </g>
+  <g fill="#f5c451" opacity=".8"><circle cx="120" cy="160" r="3"/><circle cx="260" cy="100" r="3"/><circle cx="560" cy="140" r="3"/><circle cx="700" cy="220" r="3"/></g>
+  <text x="400" y="920" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#fff3dc" letter-spacing="8">壁炉之夜</text>
+  <text x="400" y="962" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#e6c49a" letter-spacing="4">12 · 22</text>
+</svg>

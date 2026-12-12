@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0e2347"/><stop offset="1" stop-color="#3a6f9e"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ffe9a3" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".8"><circle cx="90" cy="120" r="3"/><circle cx="210" cy="80" r="2"/><circle cx="360" cy="150" r="3"/><circle cx="520" cy="90" r="2"/><circle cx="690" cy="140" r="3"/><circle cx="760" cy="260" r="2"/><circle cx="140" cy="290" r="2"/></g>
+  <circle cx="128" cy="420" r="86" fill="url(#lamp)"/><rect x="124" y="420" width="7" height="330" fill="#0b1a32"/><circle cx="128" cy="418" r="11" fill="#ffe9a3"/>
+  <circle cx="672" cy="460" r="86" fill="url(#lamp)"/><rect x="668" y="460" width="7" height="290" fill="#0b1a32"/><circle cx="672" cy="458" r="11" fill="#ffe9a3"/>
+  <path d="M0 770 Q400 700 800 770 L800 1000 L0 1000Z" fill="#eaf3ff" opacity=".95"/>
+  <path d="M296 612 Q400 516 504 612 Z" fill="#c62828"/><path d="M296 612 Q400 566 504 612" fill="none" stroke="#8e1c1c" stroke-width="5"/><rect x="396" y="606" width="8" height="126" fill="#3a2a20"/>
+  <circle cx="358" cy="704" r="27" fill="#10203a"/><path d="M326 772 Q358 708 390 772Z" fill="#10203a"/>
+  <circle cx="446" cy="710" r="26" fill="#10203a"/><path d="M414 776 Q446 714 478 776Z" fill="#10203a"/>
+  <text x="400" y="914" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#fff" letter-spacing="8">初雪那天</text>
+  <text x="400" y="956" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#cfe4ff" letter-spacing="4">12 · 01</text>
+</svg>
